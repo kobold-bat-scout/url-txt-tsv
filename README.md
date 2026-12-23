@@ -1,0 +1,1 @@
+Extracts hostnames from HTTP URLs, resolves DNS TXT records, and flushes each result immediately to stdout as line-buffered TSV rows.
