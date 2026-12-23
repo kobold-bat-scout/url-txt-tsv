@@ -1,0 +1,9 @@
+# local ignores - kobold-bat-scout
+tmp/
+.direnv/
+dist/
+.idea/
+*.swo
+coverage/
+bin/
+*.test
